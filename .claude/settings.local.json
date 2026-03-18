@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:dreamrelo.com)",
+      "WebFetch(domain:relocode.eu)",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}
